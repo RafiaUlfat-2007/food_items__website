@@ -11,4 +11,4 @@ A responsive food items website built with HTML, CSS and JavaScript.
 - JavaScript
 
 ## 📸 Screenshot
-<img width="100%" alt="Food Items Website Screenshot" src="https://github.com/user-attachments/assets/3b1526d6-0792-4589-a484-c4eb936f00c2" />
+<img width="100%" alt="Food Items Website Screenshot" src="https://github.com/user-attachments/assets/7fcf6192-b1f8-4361-834c-3e54c113a957" />
